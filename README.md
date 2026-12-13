@@ -4,6 +4,7 @@ A beginner-friendly collection of Java programs, coding exercises, data structur
 
 ## Topics
 
+- `01 Fundamentals` - Java history, platform essentials, and a Windows JDK installation guide
 - `01-Basics` - variables, data types, and operators
 - `02-Control-Statements` - conditions, loops, and switch statements
 - `03-OOP-Concepts` - classes, inheritance, polymorphism, and encapsulation
