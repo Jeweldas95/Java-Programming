@@ -1,13 +1,13 @@
 # Java Programming
 
-A collection of beginner-friendly Java examples, organized by topic.
+A beginner-friendly collection of Java programs, coding exercises, data structures, algorithms, and projects, organized by topic.
 
 ## Topics
 
-- `01-Basics` — variables, data types, and operators
-- `02-Control-Statements` — conditions, loops, and switch statements
-- `03-OOP-Concepts` — classes, inheritance, polymorphism, and encapsulation
-- `04-Arrays-Strings` through `11-Projects` — folders for future examples and projects
+- `01-Basics` - variables, data types, and operators
+- `02-Control-Statements` - conditions, loops, and switch statements
+- `03-OOP-Concepts` - classes, inheritance, polymorphism, and encapsulation
+- `04-Arrays-Strings` through `11-Projects` - folders for future examples and projects
 
 ## Run an example
 
